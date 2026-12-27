@@ -215,3 +215,6 @@
 ## v0.4.17 — proposed
 - Fixed startup crash: removed stale `shadowGenerator.addShadowCaster(...)` calls after shadow mapping had been disabled in v0.4.16.
 - Preserved v0.4.16 and all earlier version snapshots.
+
+## v0.4.17 — proposed
+- Fixed startup crash by removing stale `shadowGenerator.addShadowCaster(...)` calls after shadow mapping was disabled in v0.4.16.
