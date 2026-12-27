@@ -1,0 +1,73 @@
+name: v0.2.0 prototype checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - "versions/v0.2.0/**"
+      - ".github/workflows/prototype-checks.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  static-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: node --check versions/v0.2.0/app.js
+      - name: Check HTML structure and required UI elements
+        run: |
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.ids = set()
+                  self.scripts = []
+                  self.styles = []
+
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if "id" in attrs:
+                      self.ids.add(attrs["id"])
+                  if tag == "script":
+                      self.scripts.append(attrs.get("src", ""))
+                  if tag == "link" and attrs.get("rel") == "stylesheet":
+                      self.styles.append(attrs.get("href", ""))
+
+          page = Page()
+          html = Path("versions/v0.2.0/index.html").read_text(encoding="utf-8")
+          page.feed(html)
+          page.close()
+
+          required = {
+              "renderCanvas", "startButton", "startOverlay", "pauseButton",
+              "airspeed", "altitude", "verticalSpeed", "heading", "rpm",
+              "fuel", "throttleValue", "mixtureValue", "throttleUp",
+              "throttleDown", "resetButton", "cameraButton"
+          }
+          missing = required - page.ids
+          if missing:
+              raise SystemExit(f"Missing required UI ids: {sorted(missing)}")
+          if "./app.js" not in page.scripts:
+              raise SystemExit("app.js is not referenced by index.html")
+          if "./styles.css" not in page.styles:
+              raise SystemExit("styles.css is not referenced by index.html")
+          if not any("babylonjs@9.40.0" in src for src in page.scripts):
+              raise SystemExit("Babylon.js dependency is not pinned to 9.40.0")
+          for path in ("index.html", "styles.css", "app.js", "README.md"):
+              full = Path("versions/v0.2.0") / path
+              if not full.is_file() or full.stat().st_size == 0:
+                  raise SystemExit(f"Missing or empty file: {full}")
+          print("PASS: HTML structure, required UI, pinned dependency, and snapshot files")
+          PY
