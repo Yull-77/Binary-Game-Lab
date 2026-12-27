@@ -9,8 +9,9 @@ Browser-based, first-person 3D flight simulator focused on free flight in a powe
 - Keyboard button controls.
 - Persistent throttle lever position: after changing the setting, the lever remains there until the pilot changes it again.
 - Realistic flight, aerodynamic and engine behavior is the central goal.
+- Selected aircraft: German Fokker Dr.I triplane, with a red livery inspired by Manfred von Richthofen's aircraft.
 
-The exact aircraft, engine, propeller, 3D engine and final technology stack are still to be selected. See [docs/GAME_DESIGN.md](docs/GAME_DESIGN.md).
+The aircraft selection is confirmed; exact engine, propeller, markings, performance data, 3D engine and final technology stack still require verification or selection. See [docs/GAME_DESIGN.md](docs/GAME_DESIGN.md).
 
 ## Browser prototype
 
