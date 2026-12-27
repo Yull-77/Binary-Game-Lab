@@ -16,7 +16,7 @@
 
 - **Последняя одобренная версия игрового кода:** не назначена.
 - **Рабочая версия:** не назначена.
-- **Последняя предложенная версия:** v0.4.12.\n- v0.4.2 — уточнённая модель подъёмной силы и направление крена; PROPOSED, проверка браузера ожидается.\n- v0.4.1 — ранний 3D-прототип свободного полёта, PROPOSED; реальный браузерный/WebGL тест пока не выполнен.\n- v0.4.0 — INCOMPLETE: преждевременно создан пустой placeholder-файл; сохранён без перезаписи, runnable-сборка находится в v0.4.1.
+- **Последняя предложенная версия:** v0.4.13.\n- v0.4.2 — уточнённая модель подъёмной силы и направление крена; PROPOSED, проверка браузера ожидается.\n- v0.4.1 — ранний 3D-прототип свободного полёта, PROPOSED; реальный браузерный/WebGL тест пока не выполнен.\n- v0.4.0 — INCOMPLETE: преждевременно создан пустой placeholder-файл; сохранён без перезаписи, runnable-сборка находится в v0.4.1.
 - v0.1.0 — техническая браузерная оболочка.
 - v0.2.0 — первый 3D-прототип свободного полёта; PROPOSED, ожидает проверок и одобрения, не является рабочей версией.
 
@@ -106,3 +106,10 @@
 - README: `versions/v0.4.12/README.md`; commit: 7ea2f5e9d64062737f8cd955e12e58a50c7dc044.
 - Standalone distribution: `dist/fokker-dr1-free-flight-v0.4.12.html`; commit: 4dd1897f66163b5a07edd49260bd858bc0af15b5.
 - Статус: PROPOSED; шесть круглых приборов (скорость, высота, авиагоризонт, курс, обороты, топливо); визуальная проверка ожидается.
+
+
+## v0.4.13 — 2026-12-28 immersive environment graphics
+- Snapshot: versions/v0.4.13/index.html; commit: 1d38c362573b2cb2477711db274764a0dcc131bd.
+- README: versions/v0.4.13/README.md; commit: fb62d3d4fd73abd508cad4444cac59cf63e60868.
+- Standalone distribution: dist/fokker-dr1-free-flight-v0.4.13.html; commit: 904ae77e3ff32044b850b2733012854dba6848e0.
+- Status: PROPOSED; procedural atmospheric sky, refined terrain/fields, layered drifting cumulus and tone mapping. Physics and controls unchanged. Browser/WebGL verification pending.
