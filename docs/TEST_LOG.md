@@ -174,3 +174,12 @@
 - Audio regression source checks: PASS — engine/propeller/wind AudioContext code and sound toggle retained.
 - Actual browser/WebGL/device gameplay and real flight handling: NOT RUN. Do not state that stable flight is confirmed.
 - Status: static/source-level checks only; proposed build.
+
+
+## TEST-015 — v0.4.7 pitch joystick direction
+- Date: 2026-12-28
+- JavaScript syntax: PASS (V8 new Function()).
+- Source assertions: PASS — pull-back joystick input now drives nose-up pitch; push-forward drives nose-down; W/S keyboard mapping is W nose-up and S nose-down.
+- GitHub immutable snapshot and standalone distribution created.
+- Browser/device interaction and real flight: NOT RUN.
+- Status: static checks only; proposed build.
