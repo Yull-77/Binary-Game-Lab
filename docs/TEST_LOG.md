@@ -251,3 +251,13 @@
 - GitHub immutable snapshot, README and standalone distribution created; exact read-back verification pending.
 - Browser/WebGL rendering, Safari/iOS device appearance and FPS: NOT RUN.
 - Status: static checks only; PROPOSED; working version unchanged.
+
+
+## TEST-023 — v0.4.15 visual pipeline rebuild
+- Дата: 2026-12-28.
+- JavaScript syntax: PASS — inline application script compiled using V8 `new Function()`.
+- Source assertions: PASS — version/title, 304-subdivision terrain, terrain micro-normal detail, airfoil mesh, soft cloud alpha texture, river ribbon, retained joystick, throttle, fuel gauge and physics regression.
+- Regression check: PASS — `updatePhysics(dt)` is byte-for-byte identical to v0.4.14.
+- GitHub snapshot, README and standalone distribution created; exact content read-back verification recorded separately after publication.
+- Browser/WebGL rendering, Safari/iPhone visual appearance, GPU load and FPS: NOT RUN. This entry does not claim photorealistic output has been confirmed on screen.
+- Status: static/source checks only; PROPOSED; working version unchanged.
