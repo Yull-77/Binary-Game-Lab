@@ -255,3 +255,12 @@ Append-only журнал. Каждая запись описывает конк�
 - Preserved v0.4.6 angle-of-attack and stability changes and v0.4.5 audio.
 - Static JavaScript parse and source assertions passed; actual browser/device input and flight tests remain NOT RUN.
 - Status: PROPOSED; working version not switched.
+
+
+## 2026-12-28 — v0.4.8 — более естественное управление Fokker Dr.I
+- Источник: `versions/v0.4.7/index.html`; создан новый неизменяемый snapshot `versions/v0.4.8/index.html`.
+- Изменены: прогрессивная кривая управляющего ввода; плавное следование поверхностей за командами; зависимость эффективности управления и демпфирования от динамического давления; оценка бокового скольжения и восстанавливающий момент рыскания.
+- Визуальные элероны верхнего крыла, руль высоты и руль направления привязаны к сглаженным положениям управляющих поверхностей.
+- Не заявляется полная 6DOF-физика: распределённая аэродинамика трёх крыльев, гироскопическая связь ротативного двигателя и исторически подтверждённые производные управления остаются будущими задачами.
+- Snapshot commit: 118de1ea91865a1c6b4ffd13fe575b986f94cd6e; README commit: fa8d91347a8a9423ea300f5203d4d54372217a9a; standalone distribution commit: a56bad21eea00b56e3f21032e110ffa7febc78b6.
+- Статус: PROPOSED; одобрение/переключение рабочей версии не выполнялось.
