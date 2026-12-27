@@ -87,3 +87,11 @@
 - Added a standalone, touch-friendly Canvas flight-game build with a visible red Fokker Dr.I, scrolling terrain/clouds, chase and cockpit presentation, persistent throttle, engine RPM, and keyboard/touch flight controls.
 - This is a 2D/2.5D playable prototype, not the promised full 3D simulator.
 - Status: proposed; not approved as the working version. Browser/device playtesting remains pending.
+
+
+## v0.4.1 — 2026-12-27
+- Added a true 3D free-flight scene for the Fokker Dr.I using Babylon.js 9.40.0: detailed three-wing aircraft mesh, animated propeller, cockpit, landing gear, rural terrain, fields, river, trees, hangar, runway and 3D cloud clusters.
+- Added mobile joystick, throttle and mixture sliders, rudder buttons, chase/cockpit cameras, pause/reset and desktop keyboard controls.
+- The build is an early 3D gameplay prototype with simplified flight dynamics; it is not a finished or historically validated simulator.
+- v0.4.1 is PROPOSED and does not replace the working version without user approval.
+- Note: an empty v0.4.0 placeholder file was committed prematurely (commit `99ca8113e23fd975b40bc4d7f9f719d4716366ad`). It is retained unchanged; the complete build is v0.4.1.
