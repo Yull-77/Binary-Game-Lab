@@ -182,3 +182,13 @@
 - Reworked cumulus clouds into layered rounded formations and added slow cloud drift.
 - Flight physics, controls, cameras, sound and six flight instruments are unchanged.
 - Browser/WebGL and device visual tests are not yet run; proposal only.
+
+
+## [v0.4.14] — 2026-12-28 — усиленная читаемость ландшафта
+- Добавлены 64 отдельные поверхности сельскохозяйственных участков, подогнанные по высоте рельефа.
+- Увеличена плотность деревьев и сформированы лесополосы; число деревьев увеличено до 1050.
+- Облачные формации увеличены, добавлены ближе к стартовой зоне; внешняя камера приближена к самолёту.
+- Уточнена сетка рельефа (208 subdivisions) и усилена яркость текстуры земли.
+- Физика полёта, управление, звук и приборы не изменялись.
+- JavaScript parse и source assertions: PASS. Реальный браузер/WebGL/mobile rendering: NOT RUN.
+- Статус: PROPOSED; рабочая версия не переключена.
