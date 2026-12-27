@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#151b1d">
+  <title>Binary Game Lab — Fokker Dr.I Flight Prototype v0.2.1</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/babylonjs@9.40.0/babylon.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <main id="simulator" aria-label="Авиасимулятор Fokker Dr.I">
+    <canvas id="renderCanvas" aria-label="Трёхмерный вид полёта"></canvas>
+    <div class="vignette"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">DR.I</span>
+        <span><strong>BINARY FLIGHT LAB</strong><small>FOKKER DREIDECKER · 1917</small></span>
+      </div>
+      <div class="top-center">
+        <span class="live-dot"></span><span id="flightStatus">ПОЛЁТ НЕ НАЧАТ</span>
+      </div>
+      <div class="top-right">
+        <span class="version-tag">v0.2.1 · PROPOSED</span>
+        <button id="pauseButton" class="icon-button" type="button" title="Пауза (P)">Ⅱ</button>
+      </div>
+    </header>
+
+    <section class="telemetry telemetry-left" aria-label="Параметры полёта">
+      <div class="telemetry-label">AIR DATA</div>
+      <div class="telemetry-grid">
+        <div><span>СКОРОСТЬ</span><strong id="airspeed">—</strong><em>км/ч</em></div>
+        <div><span>ВЫСОТА</span><strong id="altitude">—</strong><em>м</em></div>
+        <div><span>ВЕРТИКАЛЬНАЯ</span><strong id="verticalSpeed">—</strong><em>м/с</em></div>
+        <div><span>КУРС</span><strong id="heading">—</strong><em>град</em></div>
+      </div>
+    </section>
+
+    <section class="telemetry telemetry-right" aria-label="Двигатель">
+      <div class="telemetry-label">ROTARY ENGINE · UR.II</div>
+      <div class="engine-readout">
+        <div><span>ОБОРОТЫ</span><strong id="rpm">—</strong><em>об/мин</em></div>
+        <div><span>ТОПЛИВО</span><strong id="fuel">—</strong><em>кг</em></div>
+      </div>
+      <div class="throttle-row"><span>МОЩНОСТЬ</span><strong id="throttleValue">—</strong></div>
+      <div class="meter"><span id="throttleMeter"></span></div>
+      <div class="throttle-row"><span>СМЕСЬ</span><strong id="mixtureValue">—</strong></div>
+      <div class="meter mixture-meter"><span id="mixtureMeter"></span></div>
+      <div class="engine-state"><i id="engineLamp"></i><span id="engineState">ДВИГАТЕЛЬ РАБОТАЕТ</span></div>
+    </section>
+
+    <div class="reticle" aria-hidden="true"><span></span><i></i></div>
+
+    <footer class="bottom-hud">
+      <section class="control-panel">
+        <div class="panel-heading">УПРАВЛЕНИЕ</div>
+        <div class="key-grid">
+          <div><kbd>W</kbd><span>Набрать тангаж</span></div>
+          <div><kbd>S</kbd><span>Опустить нос</span></div>
+          <div><kbd>A</kbd><span>Крен влево</span></div>
+          <div><kbd>D</kbd><span>Крен вправо</span></div>
+          <div><kbd>Q</kbd><span>Рыскание влево</span></div>
+          <div><kbd>E</kbd><span>Рыскание вправо</span></div>
+          <div><kbd>R</kbd><span>Увеличить газ</span></div>
+          <div><kbd>F</kbd><span>Уменьшить газ</span></div>
+          <div><kbd>T</kbd><span>Обогатить смесь</span></div>
+          <div><kbd>G</kbd><span>Обеднить смесь</span></div>
+          <div><kbd>C</kbd><span>Внешняя камера</span></div>
+          <div><kbd>P</kbd><span>Пауза</span></div>
+        </div>
+      </section>
+
+      <section class="center-panel">
+        <div class="attitude-readout">
+          <div><span>ТАНГАЖ</span><strong id="pitchValue">—</strong></div>
+          <div><span>КРЕН</span><strong id="bankValue">—</strong></div>
+          <div><span>ПЕРЕГРУЗКА</span><strong id="gValue">—</strong></div>
+        </div>
+        <div class="throttle-controls">
+          <button id="throttleDown" type="button" aria-label="Уменьшить газ">−</button>
+          <div class="lever-track"><span id="leverFill"></span><b>РУЧКА МОЩНОСТИ</b></div>
+          <button id="throttleUp" type="button" aria-label="Увеличить газ">+</button>
+        </div>
+        <div class="center-actions">
+          <button id="cameraButton" type="button">КАМЕРА: КАБИНА</button>
+          <button id="resetButton" type="button">ПЕРЕЗАПУСК ПОЛЁТА</button>
+        </div>
+      </section>
+
+      <section class="aircraft-panel">
+        <div class="panel-heading">ЛЁТНАЯ МАШИНА</div>
+        <div class="aircraft-name">FOKKER <b>Dr.I</b></div>
+        <div class="aircraft-subtitle">TRIPLANE · ROTARY ENGINE</div>
+        <div class="spec-line"><span>ЭКИПАЖ</span><b>1</b></div>
+        <div class="spec-line"><span>МОЩНОСТЬ</span><b>110 HP*</b></div>
+        <div class="spec-line"><span>МАССА</span><b>≈590 KG*</b></div>
+        <div class="fine-print">*Справочные значения; модель физики предварительная.</div>
+      </section>
+    </footer>
+
+    <div id="startOverlay" class="overlay">
+      <div class="start-card">
+        <div class="overline">WESTERN FRONT · 1917</div>
+        <h1>FOKKER <span>Dr.I</span></h1>
+        <p class="subtitle">RED BARON FLIGHT PROTOTYPE</p>
+        <div class="start-rule"></div>
+        <p class="start-description">Свободный полёт на красном немецком триплане. Камера пилота, органы управления, ротативный двигатель и предварительная модель аэродинамики.</p>
+        <button id="startButton" class="start-button" type="button">НАЧАТЬ ПОЛЁТ <span>→</span></button>
+        <div class="start-foot">КЛАВИАТУРА · ПОЛЁТ В РЕАЛЬНОМ ВРЕМЕНИ · v0.2.1 PROPOSED</div>
+        <div id="loadError" class="load-error" role="alert"></div>
+      </div>
+    </div>
+
+    <div id="messageBar" class="message-bar" aria-live="polite"></div>
+    <div class="corner-mark">BGL / FLIGHT TEST DIVISION</div>
+  </main>
+</body>
+</html>
