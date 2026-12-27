@@ -12,3 +12,5 @@
 - [ASSET_LOG.md](ASSET_LOG.md) — происхождение и лицензии ресурсов.
 
 Обязательные правила работы находятся в корневом [AGENTS.md](../AGENTS.md). Рабочая версия — в [WORKING_VERSION.md](../WORKING_VERSION.md). Общие изменения — в [CHANGELOG.md](../CHANGELOG.md).
+
+- [AIRCRAFT_RESEARCH_FOKKER_DR1.md](AIRCRAFT_RESEARCH_FOKKER_DR1.md) — источники и предварительная техническая база красного Fokker Dr.I.
