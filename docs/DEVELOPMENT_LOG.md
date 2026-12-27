@@ -346,3 +346,9 @@ Append-only журнал. Каждая запись описывает конк�
 - Root cause from user screenshot: `makeLandscape()` called `shadowGenerator.addShadowCaster(...)` although no `shadowGenerator` was initialized after shadow mapping was disabled.
 - Removed all stale shadow-caster calls. No intentional changes to flight physics, controls, or HUD logic.
 - Status remains PROPOSED pending user validation and approval.
+
+## v0.4.18
+- Based on user-provided v0.4.17 runtime screenshot: game starts, aircraft is rendered, and instrument values are visible. Remaining visual concerns are dark terrain and disjointed dark cloud clusters.
+- Increased ambient/hemispheric lighting, subtle terrain emissive contribution, reduced bump intensity, and brightened/denser cloud puffs.
+- The two blue handles and translucent selection region in the screenshot may be iOS page-selection UI; sky-dome geometry was not changed on that uncertain evidence.
+- Status remains PROPOSED; no working-version switch.
