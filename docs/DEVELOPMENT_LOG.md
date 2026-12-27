@@ -206,3 +206,12 @@ Append-only журнал. Каждая запись описывает конк�
 - Live browser/WebGL/gameplay validation remains NOT RUN. The available headless browser runner rejected both local HTTP and file navigation with `ERR_BLOCKED_BY_ADMINISTRATOR`; this is an environment limitation, not a successful gameplay test.
 - A premature empty placeholder at `versions/v0.4.0/index.html` was accidentally committed (commit `99ca8113e23fd975b40bc4d7f9f719d4716366ad`). It is kept immutable; complete runnable snapshot is v0.4.1.
 - Status: PROPOSED; not approved as working version. Prior versions remain untouched.
+
+
+## v0.4.2 — flight handling refinement (2026-12-27)
+- Built from the immutable v0.4.1 snapshot into new paths: `versions/v0.4.2/index.html`, `versions/v0.4.2/README.md`, `dist/fokker-dr1-free-flight-v0.4.2.html`.
+- Main game snapshot commit: `478737ddc030e0963f803cf232d9f418c72595ee`; distribution commit: `e97be23840ce2c5cc5f224e1c04fdc75e68a21bb`.
+- Fixed bank input direction so a right joystick deflection lowers the right wing. Changed the lift model from a speed-only placeholder to an angle-of-attack-based lift/drag approximation; set a trimmed initial pitch.
+- Static validation on local distributable: inline JavaScript parsed successfully using Node.js `new Function()`; verified version label, angle-of-attack term and corrected roll sign.
+- Browser/WebGL/iPhone interaction tests remain NOT RUN due the headless navigation restriction described in TEST-009.
+- Status: PROPOSED; prior snapshots were not modified.
