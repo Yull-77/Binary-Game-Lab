@@ -272,3 +272,12 @@ Append-only журнал. Каждая запись описывает конк�
 - Переключение камеры и сброс полёта переинициализируют chase-camera state.
 - Snapshot commit: 7e1fd30bb07b6902b44f55e3584d352241deace3; README commit: 185e94ef1dd1aa7de0350a9d9b2ce1890df25c99; standalone distribution commit: 17b4f49f188707d624547f31ebf1d927fddcbdf3.
 - Статус: PROPOSED; рабочая версия не переключена.
+
+
+## 2026-12-28 — v0.4.10 — вертикальный рычаг газа слева
+- Источник: `versions/v0.4.9/index.html`; создан новый неизменяемый snapshot `versions/v0.4.10/index.html`.
+- Газ вынесен в отдельный вертикальный блок слева от джойстика; верхнее положение — 100%, нижнее — 0%. Справа оставлены смесь, рулевые кнопки и сброс.
+- Сохранены обработчик ввода газа, обновление процента, синхронизация с клавишами R/F и восстановление значения при сбросе.
+- Snapshot commit: 887f1ed22e758e043a8b66dcf1027dcc18273b23; README commit: 7eacebb029b3d3624afc8cf1a8eae1ed91d3762d; standalone distribution commit: 2c92ff0eb70629609df494c4a6854cbe7193b180.
+- JavaScript parse и source assertions: PASS. Визуальная браузерная, WebGL, мобильная сенсорная и игровая проверка: NOT RUN.
+- Статус: PROPOSED; рабочая версия не переключена.
