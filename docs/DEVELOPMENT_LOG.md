@@ -320,3 +320,16 @@ Append-only журнал. Каждая запись описывает конк�
 - Snapshot commit: 191b4e8ec6989a426868d64fcd5a64df18087be6; README commit: db9b703afe7e57b856d847c43837c4a8e39c793d; distribution commit: 433a7971cbe92eaafe2e449107d4cdc00a711650.
 - JavaScript parse и шесть source assertions: PASS. Браузер/WebGL/iPhone/FPS визуальная проверка: NOT RUN.
 - Статус: PROPOSED; рабочая версия не переключена.
+
+
+## 2026-12-28 — v0.4.15 — новая графическая основа сцены
+- Источник: неизменяемый snapshot `versions/v0.4.14/index.html`; создан отдельный snapshot `versions/v0.4.15/index.html`, README и standalone distribution.
+- Поверхность земли переработана в единый сельский ландшафт с нерегулярными полями, рядами посевов, лесными массивами, дорогами и bump-картой микрорельефа; 304 subdivisions. Удалены отдельные яркие геометрические плашки полей.
+- Добавлены текстура коры и органически деформированные кроны деревьев; создано 930 tree instances.
+- Облака получили мягкую альфа-текстуру и полупрозрачные слои; река — плоская лента, следующая поверхности рельефа.
+- Геометрия трёх крыльев заменена на cambered/tapered airfoil meshes с рёбрами и тканой микрофактурой полотна.
+- Переработаны атмосферное освещение, туман, ACES tone mapping и shadow mapping.
+- updatePhysics сохранена побайтно относительно v0.4.14; controls, HUD, приборы и audio logic сохранены.
+- Snapshot commit: 597f8c00993424390a3d64cea2a5128afe8fd1a0; README commit: 7686b669a30edf0d229070a325f4fdef6ff39b26; distribution commit: 9c5681b29462fd880a1b04d8ce31aa55e4f1f0b6.
+- V8 syntax parse, static source assertions и точное сравнение updatePhysics: PASS. Browser/WebGL/iPhone/FPS rendering: NOT RUN.
+- Статус: PROPOSED; одобрение и переключение рабочей версии не выполнялись.
