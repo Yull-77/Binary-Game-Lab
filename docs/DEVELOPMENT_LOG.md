@@ -247,3 +247,11 @@ Append-only журнал. Каждая запись описывает конк�
 - Preserved v0.4.5 procedural engine/propeller/wind audio.
 - Static JavaScript parse and mathematical sign/CL checks passed; actual browser flight behavior remains NOT RUN.
 - Status: PROPOSED; user approval required before changing the working version.
+
+
+## v0.4.7 — 2026-12-28 pitch joystick direction
+- Fixed the pitch-control sign so pulling the mobile joystick toward the pilot raises the nose and pushing it forward lowers the nose.
+- Corrected keyboard mapping to W nose-up / S nose-down.
+- Preserved v0.4.6 angle-of-attack and stability changes and v0.4.5 audio.
+- Static JavaScript parse and source assertions passed; actual browser/device input and flight tests remain NOT RUN.
+- Status: PROPOSED; working version not switched.
