@@ -15,3 +15,4 @@
 
 - [AIRCRAFT_RESEARCH_FOKKER_DR1.md](AIRCRAFT_RESEARCH_FOKKER_DR1.md) — источники и предварительная техническая база красного Fokker Dr.I.
 - [FLIGHT_MODEL_FOKKER_DR1.md](FLIGHT_MODEL_FOKKER_DR1.md) — математическая спецификация 6DOF, аэродинамики триплана, ротативного двигателя и винта.
+- [FLIGHT_MODEL_FOKKER_DR1.md](FLIGHT_MODEL_FOKKER_DR1.md) — проектная математическая модель полёта.
