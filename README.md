@@ -51,3 +51,6 @@ Then open http://localhost:8000 in a browser. Stop the server with Ctrl+C.
 - [docs/ASSET_LOG.md](docs/ASSET_LOG.md) — asset provenance and licensing.
 
 Every code change must be saved as a new version snapshot. Older versions must never be overwritten or deleted. A proposed version becomes the working version only after explicit user approval.
+
+
+- [Flight model specification](docs/FLIGHT_MODEL_FOKKER_DR1.md) — engineering proposal for the Fokker Dr.I six-degree-of-freedom flight model.
