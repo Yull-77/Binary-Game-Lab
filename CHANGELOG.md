@@ -114,3 +114,10 @@
 - Set initial attitude to neutral and raised zero-angle baseline lift coefficient from 0.36 to 0.40.
 - New immutable snapshot: `versions/v0.4.4/`; standalone distribution: `dist/fokker-dr1-free-flight-v0.4.4.html`.
 - Status: PROPOSED. Static syntax check passed; browser/WebGL and actual flight behavior not tested.
+
+
+## v0.4.5 — 2026-12-27 procedural flight audio
+- Added synthesized radial-engine tone and harmonic, RPM-linked propeller pulsing, and speed-responsive filtered airflow noise using the Web Audio API.
+- Added an in-game sound toggle; audio initializes after the user's start gesture to satisfy browser autoplay policies.
+- No external audio assets. Flight physics was not changed; the reported descent remains unresolved.
+- Status: PROPOSED. Static syntax and source assertions passed; actual browser audio playback not tested.
