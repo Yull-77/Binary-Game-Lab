@@ -204,3 +204,10 @@
 - Функция updatePhysics, управление, HUD, приборы и звук сохранены.
 - JavaScript parse, source assertions и сравнение updatePhysics: PASS. Реальный браузер/WebGL/iPhone/FPS тест: NOT RUN.
 - Статус: PROPOSED; рабочая версия не переключена.
+
+
+## v0.4.16 — 2026-12-28 — стабилизация рендеринга и приборов
+- Создан отдельный snapshot `versions/v0.4.16/index.html` (commit `63b5a8a8470d6b516b949b657af1c49127107849`) и README `versions/v0.4.16/README.md` (commit `fc2aa2477ef4b580d32aca34c1e318fae2f32231`).
+- Standalone distribution `dist/fokker-dr1-free-flight-v0.4.16.html` (commit `7bc6fe0a1436ed189f3517cf61ff230e0d922139`).
+- Упрощены материалы облаков до непрозрачных, отключены тени и виньетка, снижена плотность тумана. Добавлена видимая диагностика ошибок запуска/кадра/resize; HUD обновляется также в паузе.
+- Статус: PROPOSED; рабочая версия не переключена.
