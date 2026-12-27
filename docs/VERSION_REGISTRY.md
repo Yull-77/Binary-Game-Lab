@@ -67,3 +67,9 @@
 - Snapshot: `versions/v0.4.6/`; distribution: `dist/fokker-dr1-free-flight-v0.4.6.html`.
 - Snapshot commit: 962d565bbf182ee6c35b7868fb026c1f981d6eed; README commit: b31fe151d760fad952575718ea00c5df7f6cbd07; distribution commit: 97139f35237203a52b448d0cd574fc19036a5dd0.
 - Status: PROPOSED; angle-of-attack sign and pitch stability correction; sound retained; browser flight verification pending.
+
+
+## v0.4.7 — 2026-12-28 pitch joystick direction
+- Snapshot: `versions/v0.4.7/`; distribution: `dist/fokker-dr1-free-flight-v0.4.7.html`.
+- Snapshot commit: 41dbed5ba5cb6bb1c66de7869864e42161e680c4; README commit: 62647053e84e8e260810b0eb570f9e9bd9b00e87; distribution commit: 3634441cfe81397f2a8923d532642df2a51a26fb.
+- Status: PROPOSED; joystick pitch direction corrected; browser/device verification pending.
