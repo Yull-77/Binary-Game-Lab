@@ -196,3 +196,13 @@ Append-only журнал. Каждая запись описывает конк�
 - This is a 2D/2.5D game build; it does not meet the original full-3D simulator target. Do not describe it as a finished 3D simulator.
 - Static file retrieval verified. No live browser, touch-device, gameplay or physics test has been performed.
 - Status: proposed; user approval required before treating it as the working version.
+
+
+## v0.4.1 — 3D free-flight build (2026-12-27)
+- Created complete standalone HTML browser build at `versions/v0.4.1/index.html` and `dist/fokker-dr1-free-flight-v0.4.1.html`; README at `versions/v0.4.1/README.md`.
+- Main game file commit: `5664861c2c5231b11fff0e6e5b5b938dae2e11db`; distribution commit: `d1f193bf26df63d02bdadc1fbd96524b0e02798d`.
+- Implementation: Babylon.js 9.40.0, 3D Fokker Dr.I triplane with three wings, wing ribs, struts/wires, radial engine, cockpit and wheels; animated propeller; rolling terrain and procedural field texture; trees, valley river, airstrip/hangar and cloud clusters; chase and cockpit cameras; simplified free-flight force model; mobile joystick, throttle/mixture, rudder buttons, desktop controls.
+- Static validation: inline JavaScript parsed successfully with Node.js `new Function()`; the external Babylon.js script precedes the game code. Verified the file was re-read from GitHub.
+- Live browser/WebGL/gameplay validation remains NOT RUN. The available headless browser runner rejected both local HTTP and file navigation with `ERR_BLOCKED_BY_ADMINISTRATOR`; this is an environment limitation, not a successful gameplay test.
+- A premature empty placeholder at `versions/v0.4.0/index.html` was accidentally committed (commit `99ca8113e23fd975b40bc4d7f9f719d4716366ad`). It is kept immutable; complete runnable snapshot is v0.4.1.
+- Status: PROPOSED; not approved as working version. Prior versions remain untouched.
