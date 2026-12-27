@@ -102,7 +102,7 @@
 - **Среда / платформа:** GitHub, Yull-77/Binary-Game-Lab, ветка main.
 - **Команда или шаги:** повторно получить опубликованные документы и проверить доступность спецификации, статус GAME-003, ссылки на документы и неизменность файлов v0.1.0.
 - **Ожидаемый результат:** спецификация и связанные записи доступны; v0.1.0 не изменяется.
-- **Фактический результат:** ожидает повторного чтения после публикации всех обновлений.
-- **Статус:** NOT RUN до завершения аудита.
-- **Связанные ошибки:** численная/игровая валидация не проводилась.
-- **Commit SHA:** будет указан после аудита.
+- **Фактический результат:** повторно прочитаны FLIGHT_MODEL_FOKKER_DR1.md, GAME_DESIGN.md, AIRCRAFT_RESEARCH_FOKKER_DR1.md, DECISION_LOG.md, WORK_QUEUE.md, ROADMAP.md, README.md, docs/README.md, CHANGELOG.md, DEVELOPMENT_LOG.md и TEST_LOG.md; все файлы существуют и доступны. Проверены признаки 6DOF, взаимодействия трёх крыльев, гироскопической связи, модели фиксированного винта и сохраняемой команды газа. GAME-003 имеет статус REVIEW, GAME-007 — TODO. SHA файлов неизменяемого snapshot v0.1.0 совпадают с исходным аудитом: README 6a18a18157e106b5462f18e2bd93a573c4ca71e5; index.html d93b8e3a1f34173c3dd654ceac7c71453472f567; styles.css 6d0182e2768135e5a515aa5d33f975082d93ea4b; app.js dad6da4e8f3b5f65cc89e7c05b0aaa9e268ced7b.
+- **Статус:** PASS для публикации/чтения документации и неизменности v0.1.0. Численная валидация уравнений, игровые тесты и браузерное тестирование NOT RUN; код модели не создавался.
+- **Связанные ошибки:** не выявлены при аудите документов; открытые численные данные отмечены в спецификации.
+- **Commit SHA публикации документов:** FLIGHT_MODEL_FOKKER_DR1.md 10a2d6f61ab7182dc12d5195289f4f7f3ae05807; GAME_DESIGN.md f9a7ca556da6892bfe55a8224a3d8f3a958c0d35; AIRCRAFT_RESEARCH_FOKKER_DR1.md 542f6d891df70de0778830f0b69a0494424941b0; DECISION_LOG.md eec18f227a6a750dbf1a57cc494de6c47798d4d4; WORK_QUEUE.md 2e16cf2ca51e7dd6364cffe6ce7ddf9aa6d4b35f; ROADMAP.md a53189a3a5b9f29187171929c03db3e3666f66b0; README.md 714906c3d74c3e8a0293e1902dfb8f798c7c127d; docs/README.md b61b47d294a40b3ef6bda1d11fe8910ce869ccf8; CHANGELOG.md c14d89eab79c3ecea10c5c2f6c65d702d5a95b84; DEVELOPMENT_LOG.md bfd2e3f64256d5297b7b8bfd9f86155315620663.
