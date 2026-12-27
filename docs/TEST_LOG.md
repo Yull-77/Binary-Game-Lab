@@ -155,3 +155,12 @@
 - GitHub immutable snapshot and distribution: created; commit SHAs recorded in version registry after creation.
 - Browser/WebGL, iPhone Safari, live flight and handling: NOT RUN. Do not claim the aircraft has been verified to stay airborne.
 - Status: static checks only; proposed build.
+
+
+## TEST-013 — v0.4.5 procedural audio
+- Date: 2026-12-27
+- JavaScript syntax: PASS (V8 `new Function()`).
+- Source assertions: PASS — sound toggle, Web Audio API, engine oscillators, RPM-linked modulation, wind noise and per-frame parameter updates are present.
+- GitHub immutable snapshot and standalone distribution created.
+- Actual browser/phone audio playback: NOT RUN. Flight model unchanged; user-reported descent remains unresolved.
+- Status: static checks only; proposed build.
