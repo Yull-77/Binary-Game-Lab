@@ -54,3 +54,20 @@ Every code change must be saved as a new version snapshot. Older versions must n
 
 
 - [Flight model specification](docs/FLIGHT_MODEL_FOKKER_DR1.md) — engineering proposal for the Fokker Dr.I six-degree-of-freedom flight model.
+
+
+## Playable 3D prototype
+
+The first proposed playable 3D prototype is [v0.2.0](versions/v0.2.0/README.md). It includes a procedural red Fokker Dr.I-style triplane, cockpit and chase cameras, free-flight controls, persistent power setting, mixture control, engine RPM and flight telemetry.
+
+Run it locally from the repository root:
+
+    cd versions/v0.2.0
+    python3 -m http.server 8000
+
+On Windows PowerShell:
+
+    cd versions/v0.2.0
+    py -m http.server 8000
+
+Then open http://localhost:8000. Internet access is required for the pinned Babylon.js 9.40.0 CDN script. The flight model is an early playable approximation, not a historically validated simulator. The snapshot is PROPOSED and is not the approved working version.
