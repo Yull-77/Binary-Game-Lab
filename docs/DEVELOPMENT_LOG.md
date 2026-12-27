@@ -232,3 +232,10 @@ Append-only журнал. Каждая запись описывает конк�
 - Added matching standalone distribution and README.
 - Static JavaScript parse passed. No browser/WebGL or device flight test was available.
 - Status: PROPOSED; no working-version switch.
+
+
+## v0.4.5 — 2026-12-27 procedural flight audio
+- Added synthesized radial-engine tone and harmonic, RPM-linked propeller pulsing, and speed-responsive filtered airflow noise using the Web Audio API.
+- Added an in-game sound toggle; audio initializes after the user's start gesture to satisfy browser autoplay policies.
+- No external audio assets. Flight physics was not changed; the reported descent remains unresolved.
+- Status: PROPOSED. Static syntax and source assertions passed; actual browser audio playback not tested.
