@@ -136,3 +136,5 @@
 - Status: PROPOSED; previous versions preserved; working version unchanged.
 
 | v0.4.17 | PROPOSED | `versions/v0.4.17/index.html` | `dist/fokker-dr1-free-flight-v0.4.17.html` | Removed stale shadow caster calls causing startup crash. |
+
+| v0.4.18 | PROPOSED | `versions/v0.4.18/index.html` | `dist/fokker-dr1-free-flight-v0.4.18.html` | Terrain lighting and cloud appearance tuning; no intended flight/HUD logic changes. |
