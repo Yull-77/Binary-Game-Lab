@@ -49,3 +49,9 @@
 - Snapshot: `versions/v0.4.3/`; distribution: `dist/fokker-dr1-free-flight-v0.4.3.html`.
 - Commit: `c4e4c07634953ae9dba29c920ccecd76ecda9b8e`; distribution commit: `a50c1fe15dd271c00e8d29c6197124a978c37728`.
 - Status: PROPOSED; baseline lift at zero AoA and neutral initial trim; browser verification pending.
+
+
+## v0.4.4 — 2026-12-27 startup trim correction
+- Snapshot: `versions/v0.4.4/`; distribution: `dist/fokker-dr1-free-flight-v0.4.4.html`.
+- Snapshot commit: 16dae1bf506c73ef16da890c97bd930cbf4e5472; README commit: 801f3566689284bce880617f423a2c5ece3926d2; distribution commit: da99383a939003d55f9e99f932e09ba6c209a7c5.
+- Status: PROPOSED; neutral initial attitude and baseline lift coefficient 0.40; browser verification pending.
