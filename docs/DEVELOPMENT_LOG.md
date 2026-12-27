@@ -215,3 +215,11 @@ Append-only журнал. Каждая запись описывает конк�
 - Static validation on local distributable: inline JavaScript parsed successfully using Node.js `new Function()`; verified version label, angle-of-attack term and corrected roll sign.
 - Browser/WebGL/iPhone interaction tests remain NOT RUN due the headless navigation restriction described in TEST-009.
 - Status: PROPOSED; prior snapshots were not modified.
+
+
+## v0.4.3 — initial lift correction (2026-12-27)
+- Created `versions/v0.4.3/index.html`, `versions/v0.4.3/README.md`, and `dist/fokker-dr1-free-flight-v0.4.3.html`.
+- Main file commit: `c4e4c07634953ae9dba29c920ccecd76ecda9b8e`; distribution commit: `a50c1fe15dd271c00e8d29c6197124a978c37728`.
+- Diagnosis: the previous model computed lift as proportional only to angle of attack, giving almost zero lift near the initial trimmed attitude. v0.4.3 adds a baseline lift coefficient and neutral initial attitude.
+- Static validation: embedded JavaScript parsed successfully with V8 `new Function()`; GitHub file was re-read.
+- Live browser/WebGL/device test remains NOT RUN. Status PROPOSED.
