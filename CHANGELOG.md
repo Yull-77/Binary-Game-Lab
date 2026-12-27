@@ -74,3 +74,10 @@
 - Используется закреплённый Babylon.js 9.40.0 CDN для прототипа; self-hosting и production tech stack остаются открытыми.
 - Физика в v0.2.0 упрощённая и предварительная; полная 6DOF спецификация пока не реализована, численная калибровка не проведена.
 - Статус версии — PROPOSED; пользовательское браузерное тестирование и одобрение ожидаются. Рабочая версия не менялась.
+
+
+## v0.2.1 — 2026-12-27
+- Fixed standalone HTML script execution order: Babylon.js now loads before the inline game code, and the game code runs after the page DOM is parsed.
+- Added immutable version files under `versions/v0.2.1/` and standalone distributable `dist/fokker-dr1-flight-v0.2.1.html`.
+- The v0.2.0 files were not modified or deleted.
+- Status: proposed; static script-order check passed. Live browser/iOS gameplay testing remains pending.
