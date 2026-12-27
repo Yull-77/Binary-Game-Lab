@@ -193,3 +193,13 @@
 - GitHub immutable snapshot and standalone distribution: created; commit SHAs recorded in development log and version registry.
 - Browser/WebGL rendering, touch controls on a real device, and actual flight response: NOT RUN.
 - Status: source/static checks only; PROPOSED build; no working-version switch.
+
+
+## TEST-017 — v0.4.9 chase camera
+- Дата: 2026-12-28.
+- JavaScript syntax: PASS — inline script compiled with V8 `new Function()`.
+- Source assertions: PASS — smoothed camera position/target, aircraft-relative offset, forward look-ahead and reset initialization present.
+- Numerical smoothing checks: PASS — exponential interpolation is positive, bounded and frame-rate-aware for 30/60 FPS.
+- GitHub immutable snapshot and standalone distribution: created; exact content re-read verification pending in this entry.
+- Browser/WebGL visual tracking and real-device testing: NOT RUN.
+- Status: source/static checks only; PROPOSED.
