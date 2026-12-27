@@ -113,3 +113,10 @@
 - README: versions/v0.4.13/README.md; commit: fb62d3d4fd73abd508cad4444cac59cf63e60868.
 - Standalone distribution: dist/fokker-dr1-free-flight-v0.4.13.html; commit: 904ae77e3ff32044b850b2733012854dba6848e0.
 - Status: PROPOSED; procedural atmospheric sky, refined terrain/fields, layered drifting cumulus and tone mapping. Physics and controls unchanged. Browser/WebGL verification pending.
+
+
+## v0.4.14 — 2026-12-28 усиленная читаемость ландшафта
+- Snapshot: `versions/v0.4.14/index.html`; commit: 191b4e8ec6989a426868d64fcd5a64df18087be6.
+- README: `versions/v0.4.14/README.md`; commit: db9b703afe7e57b856d847c43837c4a8e39c793d.
+- Standalone distribution: `dist/fokker-dr1-free-flight-v0.4.14.html`; commit: 433a7971cbe92eaafe2e449107d4cdc00a711650.
+- Status: PROPOSED; более читаемые поля, лесополосы, увеличенные близкие облака и приближённая внешняя камера. Физика/управление без изменений. Browser/WebGL verification pending.
