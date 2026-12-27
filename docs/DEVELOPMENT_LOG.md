@@ -179,3 +179,13 @@ Append-only журнал. Каждая запись описывает конк�
 - **Commit SHA конфигурации CI:** c4231935d0496ce4c4658571283d1f9753aaac2f.
 - **Commit SHA документации:** VERSION_REGISTRY.md 1117e10a60c95546bf1fe09a124b4492e0a6fcaf; WORK_QUEUE.md baef7765b66ff1a181e224d33338af42c3305fd2; ROADMAP.md 0cff2dec2a1cdbe905cba6994dab0c8971bd26ce; DECISION_LOG.md c4ccfc6980d024ee0143c9773c7d8caec441c657; GAME_DESIGN.md d6d6539eb7702332dec65e4fc2e6be484788aee2; README.md 66d3891e6b7af90cb16a3e295e538c7fd224f1a0; CHANGELOG.md f225ff9fc109c2dcee5697a011b58231196c33d9; ASSET_LOG.md 066c291ce60a75b250c9b7fbcfc4da8459adeb0e.
 - **Следующий шаг:** получить результат локального запуска и браузерного тестирования v0.2.0; исправления вносить только отдельным следующим snapshot.
+
+
+## v0.2.1 — standalone startup packaging fix (2026-12-27)
+- Root cause: the v0.2.0 standalone bundle executed its inline game script in the document head before the deferred Babylon.js script ran and before the game DOM elements existed. The startup guard returned early, so the Start button never received its event handler.
+- Fix: standalone bundle loads Babylon.js synchronously in the head and places the inline game script after the page markup, immediately before the closing body tag.
+- New immutable files: `versions/v0.2.1/index.html`, `styles.css`, `app.js`, `README.md`; distributable: `dist/fokker-dr1-flight-v0.2.1.html`.
+- Distribution commit: `518d5eee845eb7aa793684a484f46f9b1607893f`.
+- Static validation: verified Babylon.js script precedes inline app code and app code is after the body start/DOM markup.
+- Not tested: live iOS browser, desktop browser, WebGL rendering, flight controls, physics.
+- v0.2.0 and v0.1.0 remain unchanged. v0.2.1 is proposed and has not been approved as the working version.
