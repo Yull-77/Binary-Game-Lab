@@ -55,3 +55,9 @@
 - Snapshot: `versions/v0.4.4/`; distribution: `dist/fokker-dr1-free-flight-v0.4.4.html`.
 - Snapshot commit: 16dae1bf506c73ef16da890c97bd930cbf4e5472; README commit: 801f3566689284bce880617f423a2c5ece3926d2; distribution commit: da99383a939003d55f9e99f932e09ba6c209a7c5.
 - Status: PROPOSED; neutral initial attitude and baseline lift coefficient 0.40; browser verification pending.
+
+
+## v0.4.5 — 2026-12-27 procedural flight audio
+- Snapshot: `versions/v0.4.5/`; distribution: `dist/fokker-dr1-free-flight-v0.4.5.html`.
+- Snapshot commit: 3e826af5765b04d26a4861e5dbe147684a917db; README commit: 1d0cc5744cc2a27cfa9610b8e0a4fc404d239016; distribution commit: 95e4d03c0921a6770207331a45b7c2782aaf4e65.
+- Status: PROPOSED; synthesized engine/propeller and airflow audio; actual playback verification pending; flight physics unchanged.
