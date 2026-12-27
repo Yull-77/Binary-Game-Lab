@@ -145,3 +145,13 @@
 - GitHub file retrieval: PASS.
 - Lift/trim source patch presence: PASS.
 - Actual flight behavior, WebGL, mobile and desktop browser: NOT RUN. This correction is reasoned from the source, not confirmed by runtime testing.
+
+
+## TEST-012 — v0.4.4 startup trim correction
+- Date: 2026-12-27
+- Source audit: PASS — confirmed v0.4.3 initial quaternion used -0.075 rad while reset used 0 rad.
+- Patch assertions: PASS — v0.4.4 initial quaternion is neutral and baseline lift coefficient is 0.40.
+- JavaScript syntax: PASS — inline application script compiled with V8 `new Function()`.
+- GitHub immutable snapshot and distribution: created; commit SHAs recorded in version registry after creation.
+- Browser/WebGL, iPhone Safari, live flight and handling: NOT RUN. Do not claim the aircraft has been verified to stay airborne.
+- Status: static checks only; proposed build.
