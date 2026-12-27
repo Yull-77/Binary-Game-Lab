@@ -212,3 +212,13 @@
 - GitHub immutable snapshot, README and standalone distribution created.
 - Browser/WebGL layout, Safari/Chrome vertical-range rendering, real-device touch/drag and gameplay: NOT RUN.
 - Status: static/source-level checks only; PROPOSED.
+
+## TEST-019 — v0.4.11 compact flight instruments
+- Дата: 2026-12-28.
+- JavaScript syntax: PASS — встроенный скрипт скомпилирован через V8 `new Function()`.
+- Source assertions: PASS — четыре прибора (скорость, высота, авиагоризонт, курс), обновление стрелок/шкалы/элементов, компактные media queries; старые широкие digital readouts удалены.
+- Numerical checks: PASS — шкалы указателей проверены на минимуме, середине, максимуме и насыщении диапазона.
+- Управление газа, смесь, джойстик, камера и старые ключевые элементы сохранены в HTML.
+- GitHub snapshot, README и standalone distribution созданы; точное повторное чтение файлов проверяется после публикации.
+- Браузер/WebGL, разные размеры экрана, Safari/Chrome, мобильное касание и фактическое визуальное поведение авиагоризонта: NOT RUN.
+- Статус: статические проверки; PROPOSED; рабочая версия не переключена.
