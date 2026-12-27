@@ -222,3 +222,12 @@
 - GitHub snapshot, README и standalone distribution созданы; точное повторное чтение файлов проверяется после публикации.
 - Браузер/WebGL, разные размеры экрана, Safari/Chrome, мобильное касание и фактическое визуальное поведение авиагоризонта: NOT RUN.
 - Статус: статические проверки; PROPOSED; рабочая версия не переключена.
+
+## TEST-020 — v0.4.12 RPM and fuel gauges
+- Дата: 2026-12-28.
+- JavaScript syntax: PASS — inline script compiled with V8 `new Function()`.
+- Source assertions: PASS — тахометр и топливомер имеют отдельные SVG-стрелки и значения, оба обновляются от state; прежние четыре прибора сохранены; цифровые readouts RPM/fuel из верхней панели удалены.
+- Numerical checks: PASS — обе шкалы проверены на минимуме, середине и максимуме.
+- GitHub snapshot, README и standalone distribution созданы; exact read-back verification выполняется после публикации.
+- Browser/WebGL, mobile viewport, Safari/Chrome visual rendering: NOT RUN.
+- Status: static checks only; PROPOSED; no working-version switch.
