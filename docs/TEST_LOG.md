@@ -231,3 +231,13 @@
 - GitHub snapshot, README и standalone distribution созданы; exact read-back verification выполняется после публикации.
 - Browser/WebGL, mobile viewport, Safari/Chrome visual rendering: NOT RUN.
 - Status: static checks only; PROPOSED; no working-version switch.
+
+
+## TEST-021 — v0.4.13 immersive environment graphics
+- Дата: 2026-12-28.
+- JavaScript syntax: PASS — inline script compiled with V8 new Function().
+- Source assertions: PASS — atmospheric sky dome, ACES tone mapping, 2048×2048 terrain texture, crop-row/field-detail code, terrain subdivision increase, layered cloud lobes, drifting cloud update and legacy HUD/controls are present.
+- Regression check: PASS — updatePhysics function is byte-for-byte unchanged from v0.4.12.
+- GitHub immutable snapshot, README and standalone distribution created; exact read-back verification follows.
+- Desktop/mobile browser, Babylon.js WebGL rendering, performance/FPS, Safari/Chrome and visual inspection: NOT RUN.
+- Status: static checks only; PROPOSED; working version unchanged.
