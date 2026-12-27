@@ -218,3 +218,7 @@
 
 ## v0.4.17 — proposed
 - Fixed startup crash by removing stale `shadowGenerator.addShadowCaster(...)` calls after shadow mapping was disabled in v0.4.16.
+
+## v0.4.18 — proposed
+- Visual pass: brighter ambient/hemispheric fill, subtle terrain emissive lift, lower terrain bump intensity, and brighter denser clouds with reduced underside contrast.
+- Retains the v0.4.17 startup correction. No flight-control or instrument logic changes intended.
