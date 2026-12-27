@@ -106,3 +106,15 @@
 - **Статус:** PASS для публикации/чтения документации и неизменности v0.1.0. Численная валидация уравнений, игровые тесты и браузерное тестирование NOT RUN; код модели не создавался.
 - **Связанные ошибки:** не выявлены при аудите документов; открытые численные данные отмечены в спецификации.
 - **Commit SHA публикации документов:** FLIGHT_MODEL_FOKKER_DR1.md 10a2d6f61ab7182dc12d5195289f4f7f3ae05807; GAME_DESIGN.md f9a7ca556da6892bfe55a8224a3d8f3a958c0d35; AIRCRAFT_RESEARCH_FOKKER_DR1.md 542f6d891df70de0778830f0b69a0494424941b0; DECISION_LOG.md eec18f227a6a750dbf1a57cc494de6c47798d4d4; WORK_QUEUE.md 2e16cf2ca51e7dd6364cffe6ce7ddf9aa6d4b35f; ROADMAP.md a53189a3a5b9f29187171929c03db3e3666f66b0; README.md 714906c3d74c3e8a0293e1902dfb8f798c7c127d; docs/README.md b61b47d294a40b3ef6bda1d11fe8910ce869ccf8; CHANGELOG.md c14d89eab79c3ecea10c5c2f6c65d702d5a95b84; DEVELOPMENT_LOG.md bfd2e3f64256d5297b7b8bfd9f86155315620663.
+
+
+## 2026-12-27 — TEST-008 — Аудит файлов v0.2.0
+
+- **Объект проверки:** snapshot v0.2.0 и его связанная документация.
+- **Среда / платформа:** GitHub, Yull-77/Binary-Game-Lab, ветка main.
+- **Команда или шаги:** повторно получить четыре файла v0.2.0 через GitHub; проверить наличие и непустое содержимое; сравнить snapshot commit SHA; проверить регистрацию версии и инструкцию запуска.
+- **Ожидаемый результат:** все четыре файла доступны; v0.2.0 зарегистрирована как PROPOSED; v0.1.0 остаётся неизменной.
+- **Фактический результат:** повторное чтение GitHub доступно для четырёх файлов; запись версии и инструкции опубликованы. SHA каталога snapshot — 09f01892426c4d06087ca7b8ad5565f5f2286fd8. Четыре файла v0.1.0 сохраняют прежние SHA (README 6a18a18157e106b5462f18e2bd93a573c4ca71e5; index.html d93b8e3a1f34173c3dd654ceac7c71453472f567; styles.css 6d0182e2768135e5a515aa5d33f975082d93ea4b; app.js dad6da4e8f3b5f65cc89e7c05b0aaa9e268ced7b).
+- **Статус:** PASS для наличия/чтения GitHub-файлов и неизменности v0.1.0. JavaScript syntax, HTML parser, локальный HTTP smoke test, WebGL rendering и реальная проверка flight handling — NOT RUN. Попытка скачать исходник в контейнер для node --check завершилась DNS-ошибкой raw.githubusercontent.com. GitHub Actions workflow создан (commit c4231935d0496ce4c4658571283d1f9753aaac2f), но список запусков пуст; результат CI отсутствует.
+- **Связанные ошибки:** runtime-дефекты пока неизвестны, потому что браузерный тест не выполнен. Ограничения модели перечислены в versions/v0.2.0/README.md.
+- **Commit SHA:** запись опубликована после обновления документации.
