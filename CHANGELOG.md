@@ -172,3 +172,13 @@
 - Сохранены четыре прибора v0.4.11; управление и физика не менялись.
 - JavaScript parse, source assertions и числовые проверки шкал: PASS; браузерная/мобильная визуальная проверка: NOT RUN.
 - Статус: PROPOSED; рабочая версия не переключена.
+
+
+## [v0.4.13] — 2026-12-28 — PROPOSED
+- Added a procedural atmospheric sky dome with blue zenith, horizon haze and subtle cirrus texture.
+- Enabled ACES tone mapping and refined ambient/sun lighting.
+- Rebuilt the agricultural ground texture at 2048×2048 with irregular field parcels, crop rows, tree belts and country lanes.
+- Added finer rolling-terrain variation and increased tree instances.
+- Reworked cumulus clouds into layered rounded formations and added slow cloud drift.
+- Flight physics, controls, cameras, sound and six flight instruments are unchanged.
+- Browser/WebGL and device visual tests are not yet run; proposal only.
