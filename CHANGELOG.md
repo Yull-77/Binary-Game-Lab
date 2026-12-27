@@ -95,3 +95,9 @@
 - The build is an early 3D gameplay prototype with simplified flight dynamics; it is not a finished or historically validated simulator.
 - v0.4.1 is PROPOSED and does not replace the working version without user approval.
 - Note: an empty v0.4.0 placeholder file was committed prematurely (commit `99ca8113e23fd975b40bc4d7f9f719d4716366ad`). It is retained unchanged; the complete build is v0.4.1.
+
+
+## v0.4.2 — 2026-12-27
+- Tuned free-flight dynamics using an angle-of-attack lift/drag approximation and corrected the right-roll control direction.
+- Refined initial trimmed attitude and updated the standalone HTML title/version label.
+- v0.4.2 is PROPOSED; it has not been browser/device tested and does not replace the working version.
