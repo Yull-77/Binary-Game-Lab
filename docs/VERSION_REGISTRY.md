@@ -16,7 +16,7 @@
 
 - **Последняя одобренная версия игрового кода:** не назначена.
 - **Рабочая версия:** не назначена.
-- **Последняя предложенная версия:** v0.4.2.\n- v0.4.2 — уточнённая модель подъёмной силы и направление крена; PROPOSED, проверка браузера ожидается.\n- v0.4.1 — ранний 3D-прототип свободного полёта, PROPOSED; реальный браузерный/WebGL тест пока не выполнен.\n- v0.4.0 — INCOMPLETE: преждевременно создан пустой placeholder-файл; сохранён без перезаписи, runnable-сборка находится в v0.4.1.
+- **Последняя предложенная версия:** v0.4.3.\n- v0.4.2 — уточнённая модель подъёмной силы и направление крена; PROPOSED, проверка браузера ожидается.\n- v0.4.1 — ранний 3D-прототип свободного полёта, PROPOSED; реальный браузерный/WebGL тест пока не выполнен.\n- v0.4.0 — INCOMPLETE: преждевременно создан пустой placeholder-файл; сохранён без перезаписи, runnable-сборка находится в v0.4.1.
 - v0.1.0 — техническая браузерная оболочка.
 - v0.2.0 — первый 3D-прототип свободного полёта; PROPOSED, ожидает проверок и одобрения, не является рабочей версией.
 
@@ -43,3 +43,9 @@
 - New immutable snapshot: `versions/v0.4.2/`; distribution: `dist/fokker-dr1-free-flight-v0.4.2.html`.
 - Commit: `478737ddc030e0963f803cf232d9f418c72595ee`; distribution commit: `e97be23840ce2c5cc5f224e1c04fdc75e68a21bb`.
 - Status: PROPOSED; angle-of-attack lift/drag approximation and right-roll input correction; browser test pending.
+
+
+## v0.4.3 — 2026-12-27 initial lift correction
+- Snapshot: `versions/v0.4.3/`; distribution: `dist/fokker-dr1-free-flight-v0.4.3.html`.
+- Commit: `c4e4c07634953ae9dba29c920ccecd76ecda9b8e`; distribution commit: `a50c1fe15dd271c00e8d29c6197124a978c37728`.
+- Status: PROPOSED; baseline lift at zero AoA and neutral initial trim; browser verification pending.
