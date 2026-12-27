@@ -164,3 +164,13 @@
 - GitHub immutable snapshot and standalone distribution created.
 - Actual browser/phone audio playback: NOT RUN. Flight model unchanged; user-reported descent remains unresolved.
 - Status: static checks only; proposed build.
+
+
+## TEST-014 — v0.4.6 angle-of-attack correction
+- Date: 2026-12-28
+- JavaScript syntax: PASS (V8 `new Function()`).
+- Formula assertions: PASS — positive nose-up alpha is computed as the negative body-up/airflow dot-product arcsine; restoring pitch term uses the corrected sign.
+- Numerical trend check: PASS — at nose-up 0°, 5°, 10°, alpha is 0°, 5°, 10° and the linear CL stage rises approximately 0.400, 0.732, 1.063 before stall limiting.
+- Audio regression source checks: PASS — engine/propeller/wind AudioContext code and sound toggle retained.
+- Actual browser/WebGL/device gameplay and real flight handling: NOT RUN. Do not state that stable flight is confirmed.
+- Status: static/source-level checks only; proposed build.
