@@ -61,3 +61,9 @@
 - Snapshot: `versions/v0.4.5/`; distribution: `dist/fokker-dr1-free-flight-v0.4.5.html`.
 - Snapshot commit: 3e826af5765b04d26a4861e5dbe147684a917db; README commit: 1d0cc5744cc2a27cfa9610b8e0a4fc404d239016; distribution commit: 95e4d03c0921a6770207331a45b7c2782aaf4e65.
 - Status: PROPOSED; synthesized engine/propeller and airflow audio; actual playback verification pending; flight physics unchanged.
+
+
+## v0.4.6 — 2026-12-28 flight-model sign correction
+- Snapshot: `versions/v0.4.6/`; distribution: `dist/fokker-dr1-free-flight-v0.4.6.html`.
+- Snapshot commit: 962d565bbf182ee6c35b7868fb026c1f981d6eed; README commit: b31fe151d760fad952575718ea00c5df7f6cbd07; distribution commit: 97139f35237203a52b448d0cd574fc19036a5dd0.
+- Status: PROPOSED; angle-of-attack sign and pitch stability correction; sound retained; browser flight verification pending.
