@@ -341,3 +341,8 @@ Append-only журнал. Каждая запись описывает конк�
 - Сохранены отдельные snapshot и standalone distribution; предыдущие версии не изменялись.
 - Статические проверки: JS parse и DOM ID/guard assertions — см. TEST_LOG.
 - Статус: PROPOSED, browser/WebGL visual test не выполнен, рабочая версия не переключена.
+
+## v0.4.17
+- Root cause from user screenshot: `makeLandscape()` called `shadowGenerator.addShadowCaster(...)` although no `shadowGenerator` was initialized after shadow mapping was disabled.
+- Removed all stale shadow-caster calls. No intentional changes to flight physics, controls, or HUD logic.
+- Status remains PROPOSED pending user validation and approval.
