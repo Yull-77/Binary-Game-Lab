@@ -261,3 +261,13 @@
 - GitHub snapshot, README and standalone distribution created; exact content read-back verification recorded separately after publication.
 - Browser/WebGL rendering, Safari/iPhone visual appearance, GPU load and FPS: NOT RUN. This entry does not claim photorealistic output has been confirmed on screen.
 - Status: static/source checks only; PROPOSED; working version unchanged.
+
+
+## TEST-024 — v0.4.16 render/HUD safeguards
+- JavaScript syntax parse: PASS.
+- DOM reference check: PASS — все `$(id)` соответствуют существующим DOM ID..
+- Startup/frame error guards: PASS.
+- Opaque cloud material and shadows disabled: PASS.
+- HUD update while paused: PASS.
+- Browser/WebGL/Safari/iPhone visual test: NOT RUN; не заявляется как проверенный.
+- Status: PROPOSED; рабочая версия не переключена.
