@@ -128,3 +128,12 @@
 - **Desktop browser / WebGL:** NOT RUN — headless Chromium navigation to both local HTTP and file URLs was blocked by the execution environment (`ERR_BLOCKED_BY_ADMINISTRATOR`).
 - **iPhone Safari / touch controls / gameplay / flight model:** NOT RUN.
 - **Conclusion:** source package exists and passes static parsing; do not mark gameplay or rendering as tested. User approval is still required before any working-version switch.
+
+
+## TEST-010 — v0.4.2 handling refinement
+- **Date:** 2026-12-27
+- **JavaScript syntax:** PASS — inline application script compiles with Node.js `new Function()`.
+- **Version / physics source checks:** PASS — v0.4.2 label, angle-of-attack lift formula and corrected right-roll input are present.
+- **GitHub files:** created as immutable version and distribution paths; retrieval check pending in this log entry.
+- **Live browser / WebGL / iPhone controls / gameplay:** NOT RUN. Do not claim runtime success.
+- **Status:** Static checks pass; gameplay is unverified; proposed build only.
