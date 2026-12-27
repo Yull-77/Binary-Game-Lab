@@ -121,3 +121,11 @@
 - Added an in-game sound toggle; audio initializes after the user's start gesture to satisfy browser autoplay policies.
 - No external audio assets. Flight physics was not changed; the reported descent remains unresolved.
 - Status: PROPOSED. Static syntax and source assertions passed; actual browser audio playback not tested.
+
+
+## v0.4.6 — 2026-12-28 flight-model sign correction
+- Corrected angle-of-attack sign so a nose-up attitude relative to the flight path yields positive alpha and increasing positive lift coefficient.
+- Added a gentle positive-alpha nose-down restoring term and stronger angular-rate damping; adjusted post-critical-angle lift reduction and drag.
+- Preserved v0.4.5 procedural engine/propeller/wind audio.
+- Static JavaScript parse and mathematical sign/CL checks passed; actual browser flight behavior remains NOT RUN.
+- Status: PROPOSED; user approval required before changing the working version.
