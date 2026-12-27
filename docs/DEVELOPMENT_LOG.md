@@ -223,3 +223,12 @@ Append-only журнал. Каждая запись описывает конк�
 - Diagnosis: the previous model computed lift as proportional only to angle of attack, giving almost zero lift near the initial trimmed attitude. v0.4.3 adds a baseline lift coefficient and neutral initial attitude.
 - Static validation: embedded JavaScript parsed successfully with V8 `new Function()`; GitHub file was re-read.
 - Live browser/WebGL/device test remains NOT RUN. Status PROPOSED.
+
+
+## 2026-12-27 — v0.4.4 — startup trim and lift correction
+- Created a new immutable version; v0.4.3 and earlier snapshots were not modified.
+- Source audit found v0.4.3 initial state still used `FromEulerAngles(-.075,0,0)`, while resetFlight used neutral attitude. This mismatch could create negative angle of attack at spawn and suppress lift.
+- Changed initial attitude to neutral and baseline lift coefficient to 0.40.
+- Added matching standalone distribution and README.
+- Static JavaScript parse passed. No browser/WebGL or device flight test was available.
+- Status: PROPOSED; no working-version switch.
