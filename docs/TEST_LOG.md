@@ -203,3 +203,12 @@
 - GitHub immutable snapshot and standalone distribution: created; exact content re-read verification pending in this entry.
 - Browser/WebGL visual tracking and real-device testing: NOT RUN.
 - Status: source/static checks only; PROPOSED.
+
+
+## TEST-018 — v0.4.10 vertical throttle control
+- Дата: 2026-12-28.
+- JavaScript syntax: PASS — inline script compiled with V8 `new Function()`.
+- Source assertions: PASS — standalone vertical 0–100 throttle range on left; existing throttle input handler, HUD percentage, reset value and R/F keyboard synchronization retained; mixture slider remains on right.
+- GitHub immutable snapshot, README and standalone distribution created.
+- Browser/WebGL layout, Safari/Chrome vertical-range rendering, real-device touch/drag and gameplay: NOT RUN.
+- Status: static/source-level checks only; PROPOSED.
