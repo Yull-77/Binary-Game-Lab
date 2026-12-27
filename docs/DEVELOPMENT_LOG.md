@@ -170,3 +170,12 @@ Append-only журнал. Каждая запись описывает конк�
   - docs/README.md — b61b47d294a40b3ef6bda1d11fe8910ce869ccf8
   - CHANGELOG.md — c14d89eab79c3ecea10c5c2f6c65d702d5a95b84
 - **Следующий шаг:** собрать недостающие аэродинамические/инерционные/пропеллерные данные и решить техстек перед отдельной кодовой версией.
+
+
+## 2026-12-27 — GAME-005 — Commit-реестр v0.2.0 и документация
+
+- **Commit SHA snapshot v0.2.0:** 09f01892426c4d06087ca7b8ad5565f5f2286fd8.
+- **Commit SHA файлов snapshot:** index.html af3e60308a398af809e62fd4204d9a9ec0b3ae37; styles.css 3a841aaaf89ee84c501bc62d09bb470efd9ddd81; app.js 387a1bcb4bda154800cb9eb8d060d7068c634c20; README.md 09f01892426c4d06087ca7b8ad5565f5f2286fd8.
+- **Commit SHA конфигурации CI:** c4231935d0496ce4c4658571283d1f9753aaac2f.
+- **Commit SHA документации:** VERSION_REGISTRY.md 1117e10a60c95546bf1fe09a124b4492e0a6fcaf; WORK_QUEUE.md baef7765b66ff1a181e224d33338af42c3305fd2; ROADMAP.md 0cff2dec2a1cdbe905cba6994dab0c8971bd26ce; DECISION_LOG.md c4ccfc6980d024ee0143c9773c7d8caec441c657; GAME_DESIGN.md d6d6539eb7702332dec65e4fc2e6be484788aee2; README.md 66d3891e6b7af90cb16a3e295e538c7fd224f1a0; CHANGELOG.md f225ff9fc109c2dcee5697a011b58231196c33d9; ASSET_LOG.md 066c291ce60a75b250c9b7fbcfc4da8459adeb0e.
+- **Следующий шаг:** получить результат локального запуска и браузерного тестирования v0.2.0; исправления вносить только отдельным следующим snapshot.
