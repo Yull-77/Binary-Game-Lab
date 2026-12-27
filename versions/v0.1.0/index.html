@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Binary Game Lab — первый браузерный каркас игровой лаборатории.">
+  <title>Binary Game Lab — v0.1.0</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Binary Game Lab — главная">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>BINARY</strong><small>GAME LAB</small></span>
+      </a>
+      <div class="topbar-meta">
+        <span class="platform-tag"><span class="live-dot"></span> БРАУЗЕРНАЯ СБОРКА</span>
+        <span class="version-tag">v0.1.0 <span>·</span> PROPOSED</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="eyebrow"><span class="eyebrow-line"></span> DEVELOPMENT BUILD / 001</div>
+        <h1>Игровая лаборатория<span class="accent">.</span></h1>
+        <p class="intro-text">Первая браузерная оболочка проекта. Здесь появится игровое поле, когда мы утвердим концепцию и механику.</p>
+      </section>
+
+      <section class="workspace" aria-label="Область прототипа">
+        <div class="game-panel panel">
+          <div class="panel-heading">
+            <div><span class="panel-kicker">01 / VIEWPORT</span><h2>Игровое поле</h2></div>
+            <span class="status-chip" id="viewport-status"><span class="status-dot"></span> ОЖИДАНИЕ</span>
+          </div>
+          <div class="viewport" id="viewport">
+            <div class="viewport-grid" aria-hidden="true"></div>
+            <div class="placeholder-content">
+              <div class="placeholder-symbol" aria-hidden="true">
+                <span class="symbol-cell filled"></span><span class="symbol-cell"></span>
+                <span class="symbol-cell"></span><span class="symbol-cell filled"></span>
+              </div>
+              <p class="placeholder-label">GAME SPACE</p>
+              <h3>Здесь будет наша игра</h3>
+              <p class="placeholder-description">Пока настраиваем запуск в браузере. Игровые правила добавим после согласования идеи.</p>
+              <button class="primary-button" id="check-button" type="button">
+                <span class="button-icon" aria-hidden="true">↗</span>
+                Проверить работу интерфейса
+              </button>
+              <p class="test-feedback" id="test-feedback" role="status" aria-live="polite">Интерфейс ещё не проверен.</p>
+            </div>
+            <div class="viewport-corner corner-tl" aria-hidden="true"></div>
+            <div class="viewport-corner corner-br" aria-hidden="true"></div>
+          </div>
+          <div class="panel-foot"><span>CANVAS STATUS</span><span id="canvas-status">READY FOR GAME LOGIC</span></div>
+        </div>
+
+        <aside class="side-column">
+          <section class="panel info-panel">
+            <div class="panel-heading compact"><div><span class="panel-kicker">02 / PROJECT</span><h2>Состояние проекта</h2></div></div>
+            <dl class="status-list">
+              <div><dt>Платформа</dt><dd><span class="value-dot"></span> Браузер</dd></div>
+              <div><dt>Запуск</dt><dd>Локальный сервер</dd></div>
+              <div><dt>Технологии</dt><dd>HTML · CSS · JS</dd></div>
+              <div><dt>Игровая механика</dt><dd class="muted-value">Ожидает решения</dd></div>
+              <div><dt>Рабочая версия</dt><dd class="muted-value">Не назначена</dd></div>
+            </dl>
+          </section>
+
+          <section class="panel terminal-panel">
+            <div class="terminal-heading"><span class="terminal-lights"><i></i><i></i><i></i></span><span>LOCAL TERMINAL</span><span class="terminal-state">● READY</span></div>
+            <div class="terminal-body">
+              <p><span class="prompt">$</span> cd versions/v0.1.0</p>
+              <p><span class="prompt">$</span> python -m http.server 8000</p>
+              <p class="terminal-success">Serving on localhost:8000</p>
+              <p class="terminal-hint">Открой в браузере:</p>
+              <p class="terminal-url">http://localhost:8000</p>
+            </div>
+          </section>
+        </aside>
+      </section>
+
+      <section class="next-step">
+        <div class="next-icon" aria-hidden="true">→</div>
+        <div><span class="panel-kicker">NEXT STEP</span><h2>Определяем, во что будем играть</h2><p>После утверждения идеи заменим заглушку настоящим игровым процессом — в новой версии.</p></div>
+      </section>
+    </main>
+
+    <footer class="footer"><span>BINARY GAME LAB</span><span>FIRST BROWSER SHELL <b>·</b> 2026</span></footer>
+  </div>
+</body>
+</html>
