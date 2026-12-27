@@ -118,3 +118,13 @@
 - **Статус:** PASS для наличия/чтения GitHub-файлов и неизменности v0.1.0. JavaScript syntax, HTML parser, локальный HTTP smoke test, WebGL rendering и реальная проверка flight handling — NOT RUN. Попытка скачать исходник в контейнер для node --check завершилась DNS-ошибкой raw.githubusercontent.com. GitHub Actions workflow создан (commit c4231935d0496ce4c4658571283d1f9753aaac2f), но список запусков пуст; результат CI отсутствует.
 - **Связанные ошибки:** runtime-дефекты пока неизвестны, потому что браузерный тест не выполнен. Ограничения модели перечислены в versions/v0.2.0/README.md.
 - **Commit SHA:** запись опубликована после обновления документации.
+
+
+## TEST-009 — v0.4.1 standalone 3D build
+- **Date:** 2026-12-27
+- **Static JS parse:** PASS — embedded application script compiled with Node.js `new Function()`.
+- **Load order:** PASS — Babylon.js CDN script is in the document head, application code is after the parsed page markup.
+- **GitHub artifact:** PASS — v0.4.1 game and standalone distribution files were created and re-read.
+- **Desktop browser / WebGL:** NOT RUN — headless Chromium navigation to both local HTTP and file URLs was blocked by the execution environment (`ERR_BLOCKED_BY_ADMINISTRATOR`).
+- **iPhone Safari / touch controls / gameplay / flight model:** NOT RUN.
+- **Conclusion:** source package exists and passes static parsing; do not mark gameplay or rendering as tested. User approval is still required before any working-version switch.
