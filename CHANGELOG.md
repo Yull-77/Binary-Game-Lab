@@ -81,3 +81,9 @@
 - Added immutable version files under `versions/v0.2.1/` and standalone distributable `dist/fokker-dr1-flight-v0.2.1.html`.
 - The v0.2.0 files were not modified or deleted.
 - Status: proposed; static script-order check passed. Live browser/iOS gameplay testing remains pending.
+
+
+## v0.3.0 — 2026-12-27
+- Added a standalone, touch-friendly Canvas flight-game build with a visible red Fokker Dr.I, scrolling terrain/clouds, chase and cockpit presentation, persistent throttle, engine RPM, and keyboard/touch flight controls.
+- This is a 2D/2.5D playable prototype, not the promised full 3D simulator.
+- Status: proposed; not approved as the working version. Browser/device playtesting remains pending.
