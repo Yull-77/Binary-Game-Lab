@@ -101,3 +101,9 @@
 - Tuned free-flight dynamics using an angle-of-attack lift/drag approximation and corrected the right-roll control direction.
 - Refined initial trimmed attitude and updated the standalone HTML title/version label.
 - v0.4.2 is PROPOSED; it has not been browser/device tested and does not replace the working version.
+
+
+## v0.4.3 — 2026-12-27
+- Fixed an early-flight descent issue by adding baseline wing lift at zero angle of attack and resetting initial attitude to neutral trim.
+- New immutable version and standalone distribution; prior versions retained unchanged.
+- Status: PROPOSED; static JavaScript parse passed, live browser testing pending.
