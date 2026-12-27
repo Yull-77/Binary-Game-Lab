@@ -333,3 +333,11 @@ Append-only журнал. Каждая запись описывает конк�
 - Snapshot commit: 597f8c00993424390a3d64cea2a5128afe8fd1a0; README commit: 7686b669a30edf0d229070a325f4fdef6ff39b26; distribution commit: 9c5681b29462fd880a1b04d8ce31aa55e4f1f0b6.
 - V8 syntax parse, static source assertions и точное сравнение updatePhysics: PASS. Browser/WebGL/iPhone/FPS rendering: NOT RUN.
 - Статус: PROPOSED; одобрение и переключение рабочей версии не выполнялись.
+
+
+## v0.4.16 — 2026-12-28
+- На базе v0.4.15 выполнена стабилизация: прозрачные облака заменены непрозрачными материалами; отключены shadow mapping и vignette; снижена плотность тумана.
+- Добавлены диагностические сообщения для ошибок инициализации, отрисовки кадра и изменения размера; HUD обновляется каждый кадр, включая паузу.
+- Сохранены отдельные snapshot и standalone distribution; предыдущие версии не изменялись.
+- Статические проверки: JS parse и DOM ID/guard assertions — см. TEST_LOG.
+- Статус: PROPOSED, browser/WebGL visual test не выполнен, рабочая версия не переключена.
