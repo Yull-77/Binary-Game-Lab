@@ -11,7 +11,7 @@ Browser-based, first-person 3D flight simulator focused on free flight in a powe
 - Realistic flight, aerodynamic and engine behavior is the central goal.
 - Selected aircraft: German Fokker Dr.I triplane, with a red livery inspired by Manfred von Richthofen's aircraft.
 
-The aircraft selection is confirmed; exact engine, propeller, markings, performance data, 3D engine and final technology stack still require verification or selection. See [docs/GAME_DESIGN.md](docs/GAME_DESIGN.md).
+The aircraft selection is confirmed. A sourced preliminary technical study is available in [docs/AIRCRAFT_RESEARCH_FOKKER_DR1.md](docs/AIRCRAFT_RESEARCH_FOKKER_DR1.md). The baseline uses the Oberursel Ur.II rotary engine and a fixed-pitch wooden propeller as a research proposal; exact Richthofen 425/17 configuration and simulation parameters still require verification.
 
 ## Browser prototype
 
