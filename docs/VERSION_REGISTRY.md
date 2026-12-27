@@ -94,3 +94,9 @@
 - README: `versions/v0.4.10/README.md`; commit: 7eacebb029b3d3624afc8cf1a8eae1ed91d3762d.
 - Standalone distribution: `dist/fokker-dr1-free-flight-v0.4.10.html`; commit: 2c92ff0eb70629609df494c4a6854cbe7193b180.
 - Статус: PROPOSED; газ перенесён в вертикальный ползунок слева; браузерная и сенсорная проверка ожидается.
+
+## v0.4.11 — 2026-12-28 компактные авиационные приборы
+- Snapshot: `versions/v0.4.11/index.html`; commit: 50909755c10b6bea2637a57023684548e76388b8.
+- README: `versions/v0.4.11/README.md`; commit: 80953ac8d8ca9e5ce33c9632a1364dfb1de9a4a7.
+- Standalone distribution: `dist/fokker-dr1-free-flight-v0.4.11.html`; commit: dfc93189341f205983eed3b5f50f3cf5d506f6c2.
+- Статус: PROPOSED; компактные аналоговые приборы скорости/высоты, авиагоризонт и компас; браузерная и мобильная визуальная проверка ожидается.
