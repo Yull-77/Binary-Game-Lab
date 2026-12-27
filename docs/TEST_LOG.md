@@ -137,3 +137,11 @@
 - **GitHub files:** created as immutable version and distribution paths; retrieval check pending in this log entry.
 - **Live browser / WebGL / iPhone controls / gameplay:** NOT RUN. Do not claim runtime success.
 - **Status:** Static checks pass; gameplay is unverified; proposed build only.
+
+
+## TEST-011 — v0.4.3 initial lift correction
+- Date: 2026-12-27
+- JavaScript syntax: PASS (V8 parse via `new Function()`).
+- GitHub file retrieval: PASS.
+- Lift/trim source patch presence: PASS.
+- Actual flight behavior, WebGL, mobile and desktop browser: NOT RUN. This correction is reasoned from the source, not confirmed by runtime testing.
