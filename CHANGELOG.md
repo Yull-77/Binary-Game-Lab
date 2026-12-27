@@ -107,3 +107,10 @@
 - Fixed an early-flight descent issue by adding baseline wing lift at zero angle of attack and resetting initial attitude to neutral trim.
 - New immutable version and standalone distribution; prior versions retained unchanged.
 - Status: PROPOSED; static JavaScript parse passed, live browser testing pending.
+
+
+## [0.4.4] - 2026-12-27
+- Fixed the actual startup trim defect: initial aircraft quaternion in v0.4.3 still had a -0.075 rad pitch despite reset using neutral attitude, producing negative angle of attack and insufficient lift.
+- Set initial attitude to neutral and raised zero-angle baseline lift coefficient from 0.36 to 0.40.
+- New immutable snapshot: `versions/v0.4.4/`; standalone distribution: `dist/fokker-dr1-free-flight-v0.4.4.html`.
+- Status: PROPOSED. Static syntax check passed; browser/WebGL and actual flight behavior not tested.
