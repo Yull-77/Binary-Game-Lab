@@ -189,3 +189,10 @@ Append-only журнал. Каждая запись описывает конк�
 - Static validation: verified Babylon.js script precedes inline app code and app code is after the body start/DOM markup.
 - Not tested: live iOS browser, desktop browser, WebGL rendering, flight controls, physics.
 - v0.2.0 and v0.1.0 remain unchanged. v0.2.1 is proposed and has not been approved as the working version.
+
+
+## v0.3.0 — playable Canvas flight build (2026-12-27)
+- Added `versions/v0.3.0/fokker-dr1-flight.html` as a self-contained browser game with Canvas rendering, mobile joystick, throttle slider, rudder buttons, cockpit/chase views, flight telemetry, engine RPM/fuel, and keyboard controls.
+- This is a 2D/2.5D game build; it does not meet the original full-3D simulator target. Do not describe it as a finished 3D simulator.
+- Static file retrieval verified. No live browser, touch-device, gameplay or physics test has been performed.
+- Status: proposed; user approval required before treating it as the working version.
