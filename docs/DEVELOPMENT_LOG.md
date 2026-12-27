@@ -309,3 +309,14 @@ Append-only журнал. Каждая запись описывает конк�
 - updatePhysics и прежние controls/HUD/audio/camera logic не изменялись.
 - Snapshot commit: 1d38c362573b2cb2477711db274764a0dcc131bd; README commit: fb62d3d4fd73abd508cad4444cac59cf63e60868; distribution commit: 904ae77e3ff32044b850b2733012854dba6848e0.
 - Статус: PROPOSED; переключение рабочей версии не выполнялось.
+
+
+## 2026-12-28 — v0.4.14 — усиление визуальной читаемости окружения
+- Источник: `versions/v0.4.13/index.html`; создан новый snapshot `versions/v0.4.14/index.html` и standalone `dist/fokker-dr1-free-flight-v0.4.14.html`.
+- Добавлены 64 самостоятельных рельефно-согласованных поля с шестью вариантами оттенка; плотность сетки земли увеличена с 176 до 208 subdivisions.
+- Количество деревьев увеличено с 330 до 1050, часть деревьев организована в лесополосы.
+- Облачные формации увеличены, добавлены семь ближних формаций у стартовой зоны; камера преследования приближена.
+- updatePhysics, controls, HUD и audio logic сохранены без изменений.
+- Snapshot commit: 191b4e8ec6989a426868d64fcd5a64df18087be6; README commit: db9b703afe7e57b856d847c43837c4a8e39c793d; distribution commit: 433a7971cbe92eaafe2e449107d4cdc00a711650.
+- JavaScript parse и шесть source assertions: PASS. Браузер/WebGL/iPhone/FPS визуальная проверка: NOT RUN.
+- Статус: PROPOSED; рабочая версия не переключена.
