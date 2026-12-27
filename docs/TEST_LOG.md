@@ -271,3 +271,8 @@
 - HUD update while paused: PASS.
 - Browser/WebGL/Safari/iPhone visual test: NOT RUN; не заявляется как проверенный.
 - Status: PROPOSED; рабочая версия не переключена.
+
+## TEST-025 — v0.4.17 static regression check
+- PASS: no `shadowGenerator.addShadowCaster` references remain in v0.4.17 source.
+- PASS: source snapshot and distribution were created from the same patched content.
+- NOT RUN: real iPhone Safari/WebGL runtime test; user confirmation required.
