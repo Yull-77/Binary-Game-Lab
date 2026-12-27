@@ -100,3 +100,9 @@
 - README: `versions/v0.4.11/README.md`; commit: 80953ac8d8ca9e5ce33c9632a1364dfb1de9a4a7.
 - Standalone distribution: `dist/fokker-dr1-free-flight-v0.4.11.html`; commit: dfc93189341f205983eed3b5f50f3cf5d506f6c2.
 - Статус: PROPOSED; компактные аналоговые приборы скорости/высоты, авиагоризонт и компас; браузерная и мобильная визуальная проверка ожидается.
+
+## v0.4.12 — 2026-12-28 тахометр и топливомер
+- Snapshot: `versions/v0.4.12/index.html`; commit: a86236b63210eae980d98cc3c6c5a12d1df5927f.
+- README: `versions/v0.4.12/README.md`; commit: 7ea2f5e9d64062737f8cd955e12e58a50c7dc044.
+- Standalone distribution: `dist/fokker-dr1-free-flight-v0.4.12.html`; commit: 4dd1897f66163b5a07edd49260bd858bc0af15b5.
+- Статус: PROPOSED; шесть круглых приборов (скорость, высота, авиагоризонт, курс, обороты, топливо); визуальная проверка ожидается.
