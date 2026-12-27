@@ -16,7 +16,7 @@
 
 - **Последняя одобренная версия игрового кода:** не назначена.
 - **Рабочая версия:** не назначена.
-- **Последняя предложенная версия:** v0.4.1.\n- v0.4.1 — ранний 3D-прототип свободного полёта, PROPOSED; реальный браузерный/WebGL тест пока не выполнен.\n- v0.4.0 — INCOMPLETE: преждевременно создан пустой placeholder-файл; сохранён без перезаписи, runnable-сборка находится в v0.4.1.
+- **Последняя предложенная версия:** v0.4.2.\n- v0.4.2 — уточнённая модель подъёмной силы и направление крена; PROPOSED, проверка браузера ожидается.\n- v0.4.1 — ранний 3D-прототип свободного полёта, PROPOSED; реальный браузерный/WebGL тест пока не выполнен.\n- v0.4.0 — INCOMPLETE: преждевременно создан пустой placeholder-файл; сохранён без перезаписи, runnable-сборка находится в v0.4.1.
 - v0.1.0 — техническая браузерная оболочка.
 - v0.2.0 — первый 3D-прототип свободного полёта; PROPOSED, ожидает проверок и одобрения, не является рабочей версией.
 
@@ -37,3 +37,9 @@
 
 | v0.4.0 | INCOMPLETE | 2026-12-27 | `versions/v0.4.0/index.html` | `99ca8113e23fd975b40bc4d7f9f719d4716366ad` | Premature empty placeholder; immutable and not runnable. Complete build is v0.4.1. |
 | v0.4.1 | PROPOSED | 2026-12-27 | `versions/v0.4.1/` | `5664861c2c5231b11fff0e6e5b5b938dae2e11db` | First standalone 3D free-flight build; static JS syntax verified; browser/WebGL test pending. |
+
+
+## v0.4.2 — 2026-12-27 handling refinement
+- New immutable snapshot: `versions/v0.4.2/`; distribution: `dist/fokker-dr1-free-flight-v0.4.2.html`.
+- Commit: `478737ddc030e0963f803cf232d9f418c72595ee`; distribution commit: `e97be23840ce2c5cc5f224e1c04fdc75e68a21bb`.
+- Status: PROPOSED; angle-of-attack lift/drag approximation and right-roll input correction; browser test pending.
