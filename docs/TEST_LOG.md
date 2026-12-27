@@ -276,3 +276,9 @@
 - PASS: no `shadowGenerator.addShadowCaster` references remain in v0.4.17 source.
 - PASS: source snapshot and distribution were created from the same patched content.
 - NOT RUN: real iPhone Safari/WebGL runtime test; user confirmation required.
+
+## TEST-026 — v0.4.18 static checks
+- PASS: v0.4.17 stale `shadowGenerator.addShadowCaster` calls remain absent.
+- PASS: terrain light-lift and lower bump settings present.
+- PASS: cloud lightening and increased puff density settings present.
+- NOT RUN: real iPhone Safari/WebGL visual regression test. User visual confirmation required.
