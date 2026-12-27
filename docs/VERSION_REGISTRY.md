@@ -134,3 +134,5 @@
 - README: `versions/v0.4.16/README.md`; commit: `fc2aa2477ef4b580d32aca34c1e318fae2f32231`.
 - Standalone distribution: `dist/fokker-dr1-free-flight-v0.4.16.html`; commit: `7bc6fe0a1436ed189f3517cf61ff230e0d922139`.
 - Status: PROPOSED; previous versions preserved; working version unchanged.
+
+| v0.4.17 | PROPOSED | `versions/v0.4.17/index.html` | `dist/fokker-dr1-free-flight-v0.4.17.html` | Removed stale shadow caster calls causing startup crash. |
