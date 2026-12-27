@@ -299,3 +299,13 @@ Append-only журнал. Каждая запись описывает конк�
 - Snapshot commit: a86236b63210eae980d98cc3c6c5a12d1df5927f; README commit: 7ea2f5e9d64062737f8cd955e12e58a50c7dc044; standalone distribution commit: 4dd1897f66163b5a07edd49260bd858bc0af15b5.
 - JavaScript parse, source assertions, числовые проверки шкал: PASS. Браузер/WebGL, узкие экраны, мобильная визуальная проверка: NOT RUN.
 - Статус: PROPOSED; рабочая версия не переключена.
+
+
+## v0.4.13 — 2026-12-28 — визуальное окружение
+- Создан отдельный неизменяемый снимок versions/v0.4.13/index.html и standalone-файл dist/fokker-dr1-free-flight-v0.4.13.html.
+- Небо: процедурный купол, атмосферная дымка у горизонта, малоконтрастные перистые следы, ACES tone mapping.
+- Земля: текстура полей 2048×2048 с нерегулярными контурами, строками посевов, лесополосами и дорогами; слегка уточнён рельеф; число инстансов деревьев увеличено с 210 до 330.
+- Облака: 20 многослойных формаций, мягкие объёмные лопасти и медленный дрейф.
+- updatePhysics и прежние controls/HUD/audio/camera logic не изменялись.
+- Snapshot commit: 1d38c362573b2cb2477711db274764a0dcc131bd; README commit: fb62d3d4fd73abd508cad4444cac59cf63e60868; distribution commit: 904ae77e3ff32044b850b2733012854dba6848e0.
+- Статус: PROPOSED; переключение рабочей версии не выполнялось.
