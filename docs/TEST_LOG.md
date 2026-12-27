@@ -241,3 +241,13 @@
 - GitHub immutable snapshot, README and standalone distribution created; exact read-back verification follows.
 - Desktop/mobile browser, Babylon.js WebGL rendering, performance/FPS, Safari/Chrome and visual inspection: NOT RUN.
 - Status: static checks only; PROPOSED; working version unchanged.
+
+
+## TEST-022 — v0.4.14 terrain and cloud readability
+- Дата: 2026-12-28.
+- JavaScript syntax: PASS — inline script compiled with V8 `new Function()`.
+- Source assertions: PASS — 64 terrain-conforming field patches, 1050 tree instances, 208 terrain subdivisions, seven added nearby cloud formations, enlarged cloud lobes and closer chase camera.
+- Regression scope: updatePhysics, input handlers, HUD and audio source retained from v0.4.13.
+- GitHub immutable snapshot, README and standalone distribution created; exact read-back verification pending.
+- Browser/WebGL rendering, Safari/iOS device appearance and FPS: NOT RUN.
+- Status: static checks only; PROPOSED; working version unchanged.
