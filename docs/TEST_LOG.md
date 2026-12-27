@@ -183,3 +183,13 @@
 - GitHub immutable snapshot and standalone distribution created.
 - Browser/device interaction and real flight: NOT RUN.
 - Status: static checks only; proposed build.
+
+
+## TEST-016 — v0.4.8 handling refinement
+- Дата: 2026-12-28.
+- JavaScript syntax: PASS — inline script compiled with V8 `new Function()`.
+- Source assertions: PASS — progressive input curve, actuator lag, dynamic-pressure scaling, aileron/elevator/rudder state and sideslip yaw term are present; legacy direct-control formula removed.
+- Numerical trend checks: PASS — control authority increases with airspeed and decreases with altitude; small joystick inputs are softened and full input remains full-scale.
+- GitHub immutable snapshot and standalone distribution: created; commit SHAs recorded in development log and version registry.
+- Browser/WebGL rendering, touch controls on a real device, and actual flight response: NOT RUN.
+- Status: source/static checks only; PROPOSED build; no working-version switch.
