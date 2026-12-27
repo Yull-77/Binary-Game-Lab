@@ -127,3 +127,10 @@
 - README: `versions/v0.4.15/README.md`; commit: 7686b669a30edf0d229070a325f4fdef6ff39b26.
 - Standalone distribution: `dist/fokker-dr1-free-flight-v0.4.15.html`; commit: 9c5681b29462fd880a1b04d8ce31aa55e4f1f0b6.
 - Статус: PROPOSED; единая детализированная карта сельской местности, bump-рельеф, более естественные деревья/облака/вода, профилированные крылья, тканые материалы, улучшенные свет и тени. Физика полёта сохранена. Статические проверки пройдены; браузерная визуальная проверка ожидается.
+
+
+## v0.4.16 — 2026-12-28 — render/HUD stabilization
+- Snapshot: `versions/v0.4.16/index.html`; commit: `63b5a8a8470d6b516b949b657af1c49127107849`.
+- README: `versions/v0.4.16/README.md`; commit: `fc2aa2477ef4b580d32aca34c1e318fae2f32231`.
+- Standalone distribution: `dist/fokker-dr1-free-flight-v0.4.16.html`; commit: `7bc6fe0a1436ed189f3517cf61ff230e0d922139`.
+- Status: PROPOSED; previous versions preserved; working version unchanged.
