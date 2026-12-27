@@ -211,3 +211,7 @@
 - Standalone distribution `dist/fokker-dr1-free-flight-v0.4.16.html` (commit `7bc6fe0a1436ed189f3517cf61ff230e0d922139`).
 - Упрощены материалы облаков до непрозрачных, отключены тени и виньетка, снижена плотность тумана. Добавлена видимая диагностика ошибок запуска/кадра/resize; HUD обновляется также в паузе.
 - Статус: PROPOSED; рабочая версия не переключена.
+
+## v0.4.17 — proposed
+- Fixed startup crash: removed stale `shadowGenerator.addShadowCaster(...)` calls after shadow mapping had been disabled in v0.4.16.
+- Preserved v0.4.16 and all earlier version snapshots.
